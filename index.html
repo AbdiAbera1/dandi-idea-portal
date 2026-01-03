@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dandi Werdea - Idea Submission</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="logo">
+                <i class="fas fa-lightbulb"></i>
+                <h1>Dandi Werdea Idea Portal</h1>
+            </div>
+            <p class="subtitle">Share your innovative ideas for community development</p>
+        </header>
+
+        <div class="main-content">
+            <!-- USE THIS FORM - SIMPLE AND WORKS -->
+            <form id="ideaForm" action="https://formsubmit.co/YOUR_PERSONAL_EMAIL@gmail.com" method="POST">
+                <!-- Hidden fields for FormSubmit -->
+                <input type="hidden" name="_next" value="https://YOUR_GITHUB_USERNAME.github.io/dandi-idea-portal/success.html">
+                <input type="hidden" name="_subject" value="New Idea Submission - Dandi Werdea">
+                <input type="text" name="_honey" style="display:none">
+                
+                <div class="form-group">
+                    <label for="name"><i class="fas fa-user"></i> Full Name *</label>
+                    <input type="text" id="name" name="name" required placeholder="Enter your full name">
+                </div>
+
+                <div class="form-group">
+                    <label for="email"><i class="fas fa-envelope"></i> Email Address *</label>
+                    <input type="email" id="email" name="email" required placeholder="Enter your email address">
+                </div>
+
+                <div class="form-group">
+                    <label for="idea"><i class="fas fa-comment-dots"></i> Your Idea *</label>
+                    <textarea id="idea" name="idea" rows="6" required 
+                              placeholder="Describe your idea in detail"></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="category"><i class="fas fa-tag"></i> Category</label>
+                    <select id="category" name="category">
+                        <option value="">Select a category</option>
+                        <option value="education">Education</option>
+                        <option value="health">Health</option>
+                        <option value="infrastructure">Infrastructure</option>
+                        <option value="agriculture">Agriculture</option>
+                        <option value="environment">Environment</option>
+                    </select>
+                </div>
+
+                <div class="button-group">
+                    <button type="submit" class="btn-submit">
+                        <i class="fas fa-paper-plane"></i> Submit Idea
+                    </button>
+                    <button type="reset" class="btn-reset">
+                        <i class="fas fa-redo"></i> Clear Form
+                    </button>
+                </div>
+            </form>
+
+            <div class="info-box">
+                <h3><i class="fas fa-question-circle"></i> How it works</h3>
+                <ul>
+                    <li><i class="fas fa-check-circle"></i> Submit your idea</li>
+                    <li><i class="fas fa-check-circle"></i> Receive confirmation</li>
+                    <li><i class="fas fa-check-circle"></i> Administration reviews</li>
+                    <li><i class="fas fa-check-circle"></i> Selected ideas implemented</li>
+                </ul>
+            </div>
+        </div>
+
+        <footer class="footer">
+            <p>© 2024 Dandi Werdea Administration</p>
+            <p class="contact"><i class="fas fa-envelope"></i> Contact: admin@dandiwereda.gov.et</p>
+        </footer>
+    </div>
+
+    <script>
+        document.getElementById('ideaForm').addEventListener('submit', function(e) {
+            const submitBtn = document.querySelector('.btn-submit');
+            submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Submitting...';
+            submitBtn.disabled = true;
+        });
+    </script>
+</body>
+</html>
